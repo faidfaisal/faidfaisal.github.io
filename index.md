@@ -27,7 +27,6 @@ Next, I plan to go to **graduate school in Computer Engineering**, focusing on c
 ## News
 
 - **[Spring 2027]** Starting an FPGA project with BNL NSLS-II on real-time CNN-based detection of beam position monitor abnormalities.
-- **[Fall 2026]** Selected as a Stony Brook Career Center **Internship Equity Fund** stipend recipient.
 - **[Summer 2026]** **Machine Learning Intern** at **Brookhaven National Laboratory**, NSLS-II, also working on FPGA-based ML on the side.
 - **[Mar. 2026]** Won the **Best Poster Award** at the **ASEE Mid-Atlantic Section Fall 2025 Conference** for *"Binary Classification of Histopathology Slides using Convolutional Neural Networks."*
 - **[Sep. 2025]** Started as a **Research Assistant** with Prof. Peter Milder on FPGA hardware acceleration.
